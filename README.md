@@ -1,18 +1,16 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:10B981&height=260&section=header&text=Buffalo%20IDE&fontSize=76&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Code%20at%20full%20strength.&descSize=22&descAlignY=58" alt="Buffalo IDE"/>
 
+<a href="#-about">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=760&height=48&lines=Code+at+full+strength.;AI-powered+IDE+%7C+LangGraph+Workflows+%7C+npm+workspaces;Natural-language+Codegen+%7C+Express+Services+%7C+RabbitMQ" alt="Typing animation"/>
+</a>
 
-# Buffalo IDE
-
-**Code at full strength.**
-
-An AI-powered IDE that generates code from natural language, built with React, Express, and npm workspaces.
-
-<br />
+<br/>
 
 ![Status](https://img.shields.io/badge/status-ready%20to%20deploy-10B981?style=for-the-badge)
 
-<br />
+<br/>
 
 ![npm workspaces](https://img.shields.io/badge/npm_workspaces-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -26,6 +24,14 @@ An AI-powered IDE that generates code from natural language, built with React, E
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+
+<br/>
+
+[About](#-about) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Architecture](#-architecture) · [Project Structure](#-project-structure) · [Getting Started](#-getting-started) · [Deployment](#-deployment) · [Roadmap](#-roadmap)
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,50:6366F1,100:0F172A&height=3" alt="divider"/>
 
 </div>
 
@@ -167,6 +173,8 @@ docker compose up -d --build
 
 ## 🗺️ Roadmap
 
+![Progress](https://img.shields.io/badge/progress-4%20of%206%20milestones-10B981?style=for-the-badge)
+
 - [x] 🤖 AI code generation from natural language
 - [x] 🧠 LangGraph agent workflows
 - [x] 🧩 Core microservices and message-driven communication
@@ -186,6 +194,8 @@ A license has not yet been specified for this project.
 
 <div align="center">
 
-**Buffalo IDE** · Code at full strength.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3800&pause=1400&color=34D399&center=true&vCenter=true&width=520&height=34&lines=Buffalo+IDE+%C2%B7+Code+at+full+strength.;Built+by+Sujan+Bhandari" alt="Footer"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:10B981&height=120&section=footer" alt="Footer wave"/>
 
 </div>
